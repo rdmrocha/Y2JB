@@ -143,7 +143,8 @@ python payload_sender.py 192.168.1.100 9021 hen.bin
 ### Relapse Payload
 
 **Firmware Compatibility:** Works up to firmware 13.60
-- Requires an active network connection (Wi-Fi or Ethernet). 
+- Works without an active network connection: the KASLR leak falls back to an offline routing request when no interface has an address.
+- Sending `Relapse.js` manually with `payload_sender.py` still needs the console on a network; builds that run Relapse automatically work fully offline.
 
 After the Relapse payload succeeds, elfldr starts listening on port **9021**.
 
